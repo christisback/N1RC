@@ -15,6 +15,7 @@ IRC chat with the look of the late 90s and the security of today. One file, noth
 - **The old look**: grey windows, blue title bars, the Fixedsys font, colors, channels on the left and nicknames on the right. Yes, `/slap` still uses a large trout.
 - **Always encrypted to the server**: N1RC refuses to connect without TLS.
 - **End-to-end encrypted private messages** between two people using N1RC. The server can't read them, and a number lets you check that you are talking to the right person.
+- **Color emojis** with a small picker next to your message.
 - **Channel list** with search: double-click to join.
 - **Account creation on Libera.Chat** from a simple window, with no commands to type.
 - **Different sounds** for channel messages, your nickname, private messages, and joining or leaving.
@@ -74,6 +75,7 @@ Le chat IRC avec le look de la fin des années 90 et la sécurité d'aujourd'hui
 - **Le look d'époque** : fenêtres grises, barres bleues, police Fixedsys, couleurs, salons à gauche et pseudos à droite. Et oui, `/slap` donne encore une claque avec une grosse truite.
 - **Toujours chiffré jusqu'au serveur** : N1RC refuse de se connecter sans TLS.
 - **Messages privés chiffrés de bout en bout** entre deux personnes qui utilisent N1RC. Le serveur ne peut pas les lire, et un numéro permet de vérifier que tu parles à la bonne personne.
+- **Des émojis en couleur**, avec un petit bouton à côté de ton message.
 - **Liste des salons** avec recherche : double-clique pour entrer.
 - **Création d'un compte Libera.Chat** dans une fenêtre simple, sans commande à taper.
 - **Des sons différents** pour les salons, ton pseudo, les messages privés, et quand tu entres ou sors.
