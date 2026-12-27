@@ -1,0 +1,14 @@
+N1RC
+Copyright (c) 2026 Christ is back. All rights reserved.
+
+You may use N1RC for free and share unmodified copies of it for free, as long
+as this notice stays with it. You may not sell it or charge for access to it.
+
+N1RC includes components that belong to other people. Their own licenses apply
+to them and take precedence over this one. See THIRD_PARTY_LICENSES.txt.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+SOFTWARE OR ITS USE.
