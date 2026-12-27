@@ -2,15 +2,13 @@
 
 **[English](#english) | [Français](#français)**
 
-![N1RC](images/chat.png)
-
 ## English
 
-IRC chat with the look of the late 90s and the security of today. One file, nothing to install.
+IRC chat with the look of the late 90s and the security of today. One file, nothing to install. In English and French.
+
+![N1RC](images/en/chat.png)
 
 **[Download N1RC.exe](https://github.com/christisback/N1RC/releases/latest/download/N1RC.exe)** (Windows, 64-bit)
-
-The program is in French only for now.
 
 ### What it does
 
@@ -21,31 +19,32 @@ The program is in French only for now.
 - **Account creation on Libera.Chat** from a simple window, with no commands to type.
 - **Different sounds** for channel messages, your nickname, private messages, and joining or leaving.
 - **No direct file transfers**: the old DCC tricks are blocked.
+- **English and French**: N1RC follows the language of your Windows, and you can switch in the **Langue / Language** menu.
 - **No conversation is saved** on your computer.
 
 ### Screenshots
 
 A private conversation, with the number to compare:
 
-![Private message](images/private.png)
+![Private message](images/en/private.png)
 
 The channel list:
 
-![Channel list](images/channels.png)
+![Channel list](images/en/channels.png)
 
 ### Getting started
 
 1. Download **N1RC.exe** and open it.
 2. Windows may show a blue warning, because the program is not signed by a paid certificate. Click **More info**, then **Run anyway**. To check your download first, compare its SHA-256 with the one on the [release page](https://github.com/christisback/N1RC/releases/latest).
-3. Pick a nickname and a channel, then click **Connecter**. Libera.Chat is already selected.
-4. Type `/aide` to see the commands.
+3. Pick a nickname and a channel, then click **Connect**. Libera.Chat is already selected.
+4. Type `/help` to see the commands.
 
-To update, download the new version and replace the old file. Your settings are kept. In the program, **Aide → Voir s'il y a une nouvelle version** opens the download page.
+To update, download the new version and replace the old file. Your settings are kept. In the program, **Help → Check for a new version** opens the download page.
 
 ### What is not protected
 
 - Whoever runs the server can read the channels. They can also see who talks to whom, and when.
-- Private messages to someone who does not use N1RC are not end-to-end encrypted. N1RC blocks them until you agree with `/clair`.
+- Private messages to someone who does not use N1RC are not end-to-end encrypted. N1RC blocks them until you agree with `/plain`.
 - On a public network, other people may be able to see your IP address.
 - There is no forward secrecy: someone who steals your key from your computer could read old private messages they had intercepted.
 - The encryption uses known building blocks (X25519, HKDF-SHA256, ChaCha20-Poly1305), but N1RC has not been audited by an outside expert. Don't rely on it if your safety is at stake.
@@ -64,7 +63,9 @@ If you like it, you can [support me with a coffee](https://ko-fi.com/christisbac
 
 ## Français
 
-Le chat IRC avec le look de la fin des années 90 et la sécurité d'aujourd'hui. Un seul fichier, rien à installer.
+Le chat IRC avec le look de la fin des années 90 et la sécurité d'aujourd'hui. Un seul fichier, rien à installer. En français et en anglais.
+
+![N1RC](images/fr/chat.png)
 
 **[Télécharger N1RC.exe](https://github.com/christisback/N1RC/releases/latest/download/N1RC.exe)** (Windows, 64 bits)
 
@@ -77,7 +78,18 @@ Le chat IRC avec le look de la fin des années 90 et la sécurité d'aujourd'hui
 - **Création d'un compte Libera.Chat** dans une fenêtre simple, sans commande à taper.
 - **Des sons différents** pour les salons, ton pseudo, les messages privés, et quand tu entres ou sors.
 - **Aucun envoi de fichier direct** : les vieux pièges DCC sont bloqués.
+- **Français et anglais** : N1RC suit la langue de ton Windows, et tu peux changer dans le menu **Langue / Language**.
 - **Aucune conversation gardée** sur ton ordinateur.
+
+### Photos
+
+Une conversation privée, avec le numéro à comparer :
+
+![Message privé](images/fr/private.png)
+
+La liste des salons :
+
+![Liste des salons](images/fr/channels.png)
 
 ### Pour commencer
 
