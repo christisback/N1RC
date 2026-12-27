@@ -2,6 +2,8 @@
 
 **[English](#english) | [Français](#français)**
 
+**[Support me with a coffee / M'offrir un café](https://ko-fi.com/christisback)**
+
 ## English
 
 IRC chat with the look of the late 90s and the security of today. One file, nothing to install. In English and French.
@@ -58,7 +60,11 @@ Open an [issue](https://github.com/christisback/N1RC/issues). Don't paste a pass
 
 N1RC is free to use and share, but not to sell. The source code is not published. See [LICENSE](LICENSE.txt) and the [licenses of the components](THIRD_PARTY_LICENSES.txt).
 
-If you like it, you can [support me with a coffee](https://ko-fi.com/christisback).
+### Support me with a coffee
+
+N1RC is free. If you like it, you can [buy me a coffee on Ko-fi](https://ko-fi.com/christisback). Thank you!
+
+<p align='center'><a href='https://ko-fi.com/christisback'><img src='images/tip_en.png' alt='Support me with a coffee on Ko-fi' width='450'></a></p>
 
 ---
 
@@ -118,4 +124,8 @@ Ouvre une [issue](https://github.com/christisback/N1RC/issues). N'y colle jamais
 
 N1RC est gratuit à utiliser et à partager, mais pas à vendre. Le code source n'est pas publié. Voir la [licence](LICENSE.txt) et les [licences des composants](THIRD_PARTY_LICENSES.txt).
 
-Si tu l'aimes, tu peux [me soutenir avec un café](https://ko-fi.com/christisback).
+### M'offrir un café
+
+N1RC est gratuit. Si tu l'aimes, tu peux [m'offrir un café sur Ko-fi](https://ko-fi.com/christisback). Merci!
+
+<p align='center'><a href='https://ko-fi.com/christisback'><img src='images/tip_fr.png' alt="M'offrir un café sur Ko-fi" width='450'></a></p>
